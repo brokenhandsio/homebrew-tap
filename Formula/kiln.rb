@@ -3,9 +3,9 @@
 class Kiln < Formula
   desc "Documentation website generator written in Swift"
   homepage "https://github.com/brokenhandsio/kiln"
-  url "https://github.com/brokenhandsio/kiln/releases/download/v1.11.0/kiln-1.11.0-macos-arm64.tar.gz"
-  sha256 "e8cbd821ba2025672466c6c95c1a6a708d614f9d53f7c11f463e84fe6c9fa35f"
-  version "1.11.0"
+  url "https://github.com/brokenhandsio/kiln/releases/download/v1.12.0/kiln-1.12.0-macos-arm64.tar.gz"
+  sha256 "4308898ba0f3b616d885ac121e119955626cbec9c06786c162b391a9ab9392ed"
+  version "1.12.0"
   license "MIT"
 
   # The release binary is built for Apple Silicon only.
